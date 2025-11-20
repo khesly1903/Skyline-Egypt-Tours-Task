@@ -1,0 +1,366 @@
+{
+  "cities": [
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "programs": [
+        {
+          "id": "p1",
+          "type": "program",
+          "name": "Old Cairo Tour",
+          "tags": ["history", "culture"],
+          "price": 80,
+          "from": "cairo",
+          "to": "cairo"
+        },
+        {
+          "id": "p2",
+          "type": "program",
+          "name": "Pyramids & Sphinx",
+          "tags": ["pyramids", "must-see"],
+          "price": 120,
+          "from": "cairo",
+          "to": "cairo"
+        },
+        {
+          "id": "p3",
+          "type": "program",
+          "name": "Egyptian Museum",
+          "tags": ["museum", "history"],
+          "price": 60,
+          "from": "cairo",
+          "to": "cairo"
+        },
+        {
+          "id": "p4",
+          "type": "program",
+          "name": "Citadel of Saladin",
+          "tags": ["history", "architecture"],
+          "price": 70,
+          "from": "cairo",
+          "to": "cairo"
+        },
+        {
+          "id": "p5",
+          "type": "program",
+          "name": "Khan el-Khalili Bazaar",
+          "tags": ["shopping", "culture"],
+          "price": 50,
+          "from": "cairo",
+          "to": "cairo"
+        },
+        {
+          "id": "p6",
+          "type": "program",
+          "name": "Coptic Cairo Walking Tour",
+          "tags": ["history", "culture"],
+          "price": 65,
+          "from": "cairo",
+          "to": "cairo"
+        }
+      ],
+      "hotels": [
+        {
+          "id": "h1",
+          "type": "hotel",
+          "name": "Cairo Grand Hotel",
+          "price": 90,
+          "stay": "cairo"
+        },
+        {
+          "id": "h2",
+          "type": "hotel",
+          "name": "Nile View Hotel",
+          "price": 110,
+          "stay": "cairo"
+        },
+        {
+          "id": "h3",
+          "type": "hotel",
+          "name": "Cairo Boutique Inn",
+          "price": 75,
+          "stay": "cairo"
+        },
+        {
+          "id": "h4",
+          "type": "hotel",
+          "name": "Pyramids Palace Hotel",
+          "price": 120,
+          "stay": "cairo"
+        }
+      ]
+    },
+
+    {
+      "id": "luxor",
+      "name": "Luxor",
+      "programs": [
+        {
+          "id": "p7",
+          "type": "program",
+          "name": "Karnak Temple",
+          "tags": ["history", "temple"],
+          "price": 70,
+          "from": "luxor",
+          "to": "luxor"
+        },
+        {
+          "id": "p8",
+          "type": "program",
+          "name": "Valley of the Kings",
+          "tags": ["tombs", "must-see"],
+          "price": 100,
+          "from": "luxor",
+          "to": "luxor"
+        },
+        {
+          "id": "p9",
+          "type": "program",
+          "name": "Luxor Museum",
+          "tags": ["museum", "history"],
+          "price": 60,
+          "from": "luxor",
+          "to": "luxor"
+        },
+        {
+          "id": "p10",
+          "type": "program",
+          "name": "Luxor Temple Night Visit",
+          "tags": ["temple", "night"],
+          "price": 85,
+          "from": "luxor",
+          "to": "luxor"
+        },
+        {
+          "id": "p11",
+          "type": "program",
+          "name": "Hot Air Balloon Ride",
+          "tags": ["adventure", "views"],
+          "price": 150,
+          "from": "luxor",
+          "to": "luxor"
+        },
+        {
+          "id": "p12",
+          "type": "program",
+          "name": "Colossi of Memnon",
+          "tags": ["history", "statue"],
+          "price": 55,
+          "from": "luxor",
+          "to": "luxor"
+        }
+      ],
+      "hotels": [
+        {
+          "id": "h5",
+          "type": "hotel",
+          "name": "Luxor Palace Hotel",
+          "price": 85,
+          "stay": "luxor"
+        },
+        {
+          "id": "h6",
+          "type": "hotel",
+          "name": "Sunrise Resort",
+          "price": 130,
+          "stay": "luxor"
+        },
+        {
+          "id": "h7",
+          "type": "hotel",
+          "name": "Nile Panorama Hotel",
+          "price": 95,
+          "stay": "luxor"
+        },
+        {
+          "id": "h8",
+          "type": "hotel",
+          "name": "Luxor Boutique Inn",
+          "price": 75,
+          "stay": "luxor"
+        }
+      ]
+    },
+
+    {
+      "id": "aswan",
+      "name": "Aswan",
+      "programs": [
+        {
+          "id": "p13",
+          "type": "program",
+          "name": "Philae Temple",
+          "tags": ["temple", "history"],
+          "price": 75,
+          "from": "aswan",
+          "to": "aswan"
+        },
+        {
+          "id": "p14",
+          "type": "program",
+          "name": "Nubian Village Tour",
+          "tags": ["culture"],
+          "price": 65,
+          "from": "aswan",
+          "to": "aswan"
+        },
+        {
+          "id": "p15",
+          "type": "program",
+          "name": "Aswan High Dam",
+          "tags": ["engineering", "history"],
+          "price": 50,
+          "from": "aswan",
+          "to": "aswan"
+        },
+        {
+          "id": "p16",
+          "type": "program",
+          "name": "Elephantine Island Visit",
+          "tags": ["history", "nature"],
+          "price": 60,
+          "from": "aswan",
+          "to": "aswan"
+        },
+        {
+          "id": "p17",
+          "type": "program",
+          "name": "Felucca Sunset Cruise",
+          "tags": ["boat", "views"],
+          "price": 70,
+          "from": "aswan",
+          "to": "aswan"
+        },
+        {
+          "id": "p18",
+          "type": "program",
+          "name": "Botanical Garden Walk",
+          "tags": ["nature", "relax"],
+          "price": 55,
+          "from": "aswan",
+          "to": "aswan"
+        }
+      ],
+      "hotels": [
+        {
+          "id": "h9",
+          "type": "hotel",
+          "name": "Aswan Riverside Hotel",
+          "price": 95,
+          "stay": "aswan"
+        },
+        {
+          "id": "h10",
+          "type": "hotel",
+          "name": "Desert Moon Resort",
+          "price": 125,
+          "stay": "aswan"
+        },
+        {
+          "id": "h11",
+          "type": "hotel",
+          "name": "Nile Breeze Inn",
+          "price": 85,
+          "stay": "aswan"
+        },
+        {
+          "id": "h12",
+          "type": "hotel",
+          "name": "Philae View Hotel",
+          "price": 110,
+          "stay": "aswan"
+        }
+      ]
+    }
+  ],
+
+  "cruises": [
+    {
+      "id": "cruise_luxor",
+      "type": "cruise",
+      "name": "Luxor → Aswan Cruise",
+      "departureCity": "luxor",
+      "departureDays": ["monday"],
+      "durationDays": 5,
+      "price": 500,
+      "from": "luxor",
+      "to": "aswan"
+    },
+    {
+      "id": "cruise_cairo",
+      "type": "cruise",
+
+      "name": "Cairo → Aswan Cruise",
+      "departureCity": "cairo",
+      "departureDays": ["wednesday"],
+      "durationDays": 5,
+      "price": 550,
+      "from": "cairo",
+      "to": "aswan"
+    },
+    {
+      "id": "cruise_aswan",
+      "type": "cruise",
+
+      "name": "Aswan → Luxor Cruise",
+      "departureCity": "aswan",
+      "departureDays": ["friday"],
+      "durationDays": 4,
+      "price": 450,
+      "from": "aswan",
+      "to": "luxor"
+    }
+  ],
+
+  "transfers": [
+    {
+      "id": "t1",
+      "type": "transfer",
+      "name": "Cairo → Luxor Transfer",
+      "from": "cairo",
+      "to": "luxor",
+      "price": 60
+    },
+    {
+      "id": "t2",
+      "type": "transfer",
+
+      "name": "Luxor → Aswan Transfer",
+      "from": "luxor",
+      "to": "aswan",
+      "price": 50
+    },
+    {
+      "id": "t3",
+      "type": "transfer",
+
+      "name": "Aswan → Cairo Transfer",
+      "from": "aswan",
+      "to": "cairo",
+      "price": 80
+    },
+    {
+      "id": "t4",
+      "type": "transfer",
+
+      "name": "Cairo → Aswan Transfer",
+      "from": "cairo",
+      "to": "aswan",
+      "price": 100
+    }
+  ],
+  "city-tags": ["cairo", "luxor", "aswan"],
+  "tags": [
+    "history",
+    "culture",
+    "temple",
+    "pyramids",
+    "museum",
+    "must-see",
+    "adventure",
+    "nature",
+    "views",
+    "shopping",
+    "night"
+  ]
+}

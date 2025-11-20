@@ -1,0 +1,63 @@
+Make one page that makes tailor made trips for clients here is how the trips work:
+
+1-everything is flexible except cruise departures
+(They departure on certain days of the week ex:every monday from Luxor and every friday from aswan)
+
+2-user chooses length of trip,transfers (if he wants to go to another city)
+
+3-user chooses accomodation for each day (as long as he doesn't do a transfer to another city he stays in the same hotel)
+
+4-everyday the client chooses a program 
+ex:old cairo +pyramids(from the range of programs in that city)
+
+5-i want the user to be able to filter programs based on tags,names
+
+6-use a drag and drop interface
+
+7-every program,accomodation has a price
+
+8-cruises departuring from luxor take 5 days,departuring from aswan take 4 days
+
+9-user can't choose a program on cruise days (if he chooses to do a cruise)
+
+10-do add cruise button when the user clicks on it at asks him for the departure city and based on the city it automatically adds the cruise program in the trip on the last suitable day of the week and a adds a transfer to chosen city before cruise program and a transfer to the city of the program after the cruise finishes if ther were any
+
+11-use dummy data you don't have to connect to database or use api
+
+
+
+
+cruise ship
+- no accomodation
+- no transfer
+- no date selection  
+
+programs
+- select city
+- select date
+- select transfer
+- filter with tags
+-price 
+
+accomodation
+- price
+
+transfer
+
+
+* for day, select program
+
+
+
+
+## Examples
+Wanderlog – Trip Planner
+Travaa – Itinerary Builder
+Stippl – Travel Itinerary Planner
+Triptile – Custom Trip Builder
+Sygic Travel Trip Planner
+Travefy – Trip Builder for Travel Advisors
+Tourwriter – Itinerary Builder Software
+Axus Travel App – Itinerary Management
+Vamoos – Itinerary App
+Wetu – Itinerary 
